@@ -1,0 +1,18 @@
+---
+// src/components/TeamSection.astro
+
+interface Props {
+  title: string;
+  containerClass?: string;
+}
+
+const { title, containerClass } = Astro.props;
+---
+<section>
+  <h2 class="text-center text-2xl font-semibold mb-10 bg-red-100/35 rounded-2xl">
+    {title}
+  </h2>
+  <div class:list={["card-equipo", containerClass]}>
+    <slot />
+  </div>
+</section>

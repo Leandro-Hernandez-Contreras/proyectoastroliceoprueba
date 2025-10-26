@@ -1,0 +1,48 @@
+---
+import ImagesFooterComponent from './ImagesFooterComponent.astro';
+---
+<footer class="relative bg-cards p-[5]">
+  <div class="relative text-letras max-w-8xl grid grid-cols-1 md:grid-cols-3 items-center gap-8 px-5 py-5">
+    <div>
+      <table>
+        <tbody>
+          <tr>
+            <td><strong>Horario atención al publico:</strong></td>
+          </tr>
+          <tr>
+            <td>Lunes - Viernes 8:00 a 17:00 hrs.</td>
+          </tr>
+          <tr>
+            <td><strong>Dirección:</strong></td>
+          </tr>
+          <tr>
+            <td>Intendente García #674</td>
+          </tr>
+          <tr>
+            <td><strong>Teléfono:</strong></td>
+          </tr>
+          <tr>
+            <td>(65) 253 1153</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="flex mx-auto">
+      <a href="https://slepchiloe.gob.cl/" target="_blank">
+        <img src="src/assets/images/iconos/logo-sleep.png" alt="logo sleep">
+      </a>
+    </div>
+    <div class="text-center">
+      <h3 class="mb-4 inline-block text-lg font-semibold">Síguenos</h3>
+      <div class="flex justify-center items-center gap-4 mt-2.5">
+      <ImagesFooterComponent name="facebook" />
+      <ImagesFooterComponent name="instagram" />
+      <ImagesFooterComponent name="youtube" />
+      <ImagesFooterComponent name="gmail" />
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-bordes/[0.7] p-4 text-center text-sm text-letras">
+    <p>&copy; 2025 Liceo Aytue. Todos los derechos reservados.</p>
+  </div>
+</footer>

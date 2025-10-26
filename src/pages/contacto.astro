@@ -1,0 +1,26 @@
+---
+import Layout from "../layouts/Layout.astro"
+import FormCard from '../components/FormCardComponent.astro';
+import InputField from '../components/CasillasComponent.astro';
+---
+<Layout>
+<!-- Sección del formulario de contacto -->
+<div class="cards-big !mt-30"> 
+    <h5 class="text-center text-3xl font-bold mb-6 mt-5">Formulario de Contacto</h5>
+    <p class="text-center font-open mb-2">
+        El Equipo del Liceo está comprometido en atender sus consultas y preocupaciones de manera eficiente. 
+        Valoramos su retroalimentación y estamos dispuestos a colaborar con usted en todo momento.
+    </p>
+    <p class="text-center font-open mb-8">Contáctenos a través del siguiente formulario.</p>
+      <div class="mx-auto py-10">
+    <FormCard buttonText="Enviar Mensaje">
+      <InputField id="nombre" label="Nomnre Completo" />
+      <InputField id="correo" label="Correo" type="email" />
+      <InputField id="asunto" label="Asunto" />
+      <InputField id="asunto" label="Asunto" />        
+    </FormCard>
+  </div>
+
+</div>
+
+</Layout>

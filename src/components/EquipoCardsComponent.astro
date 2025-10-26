@@ -1,0 +1,12 @@
+---
+interface Props {
+  imgSrc: string;
+  text: string;
+}
+
+const { imgSrc, text } = Astro.props;
+---
+<div class:list={["card-equipo-gen"]}>
+  <img src={imgSrc} class="img-card">
+  <p class="text-card">{text}</p>
+</div>

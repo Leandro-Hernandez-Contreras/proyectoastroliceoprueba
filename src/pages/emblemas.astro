@@ -1,0 +1,60 @@
+---
+import Layout from "../layouts/Layout.astro"
+import EmblemaImage from '../components/ImagesComponent.astro';
+---
+
+<Layout>
+ <!-- Sección de imagen y título -->
+<EmblemaImage name="emblema" title="Emblemas" />
+
+<div class="flex flex-wrap justify-center gap-8 p-5">
+  <div class="box">
+    <img src="../../public/assets/image/emblema/1980.png" alt="" class="img-emblema !w-[250px]">
+    <h5 class="titulo-emblema">1980</h5>
+  </div>
+  <div class="box">
+    <img src="../../public/assets/image/emblema/2017.png" alt="" class="img-emblema">
+    <h5 class="titulo-emblema">2017</h5>
+  </div>
+  <div class="box">
+    <img src="../../public/assets/image/emblema/2020.png" alt="" class="img-emblema">
+    <h5 class="titulo-emblema">2020</h5>
+  </div>
+  <div class="box">
+    <img src="../../public/assets/image/emblema/2025.png" alt="" class="img-emblema">
+    <h5 class="titulo-emblema">2025</h5>
+  </div>
+</div>
+    <!-- seccion himno -->
+    <section class="cards-text-gen">
+      <h3 class="text-xl font-semibold mb-6 text-center">HIMNO DE LICEO AYTUE</h3>
+
+      <div class="space-y-4 text-center">
+        <p>Con cariño y amor de estudiante</p>
+        <p>Este Liceo proclama feliz</p>
+        <p>El sendero infinito y radiante</p>
+        <p>Que en tus aulas podemos seguir</p>
+
+        <p>Son felices los años pasados</p>
+        <p>Esparciendo con mucho tesón</p>
+        <p>La simiente que nunca se extingue</p>
+        <p>Cual rosal que jamás se esfumó</p>
+
+        <p>Caminemos por largos senderos</p>
+        <p>Buscaremos con ansia y afán</p>
+        <p>Lo que todos en la vida queremos,</p>
+        <p>La virtud, el progreso y la paz</p>
+
+        <p>El Castro alto orgullosa levantas</p>
+        <p>Siempre alerta guiando el saber</p>
+        <p>Derramando a raudales su esencia</p>
+        <p>Que en la vida nos lleve a vencer</p>
+
+        <p>Son felices los años pasados</p>
+        <p>Tu simiente se esparce sin fin</p>
+        <p>Seguiremos tus nobles consejos</p>
+        <p>Para así orgulloso surgir.</p>
+      </div>
+    </section>
+<video src="../../public/assets/video/HIMNO-LICEO-AYTUE-2023.mp4" class="w-full max-w-[800px] h-auto rounded-lg shadow-lg mx-auto mb-10 mt-10" controls></video>
+</Layout>

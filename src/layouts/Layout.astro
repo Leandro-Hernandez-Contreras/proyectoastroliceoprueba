@@ -1,0 +1,27 @@
+---
+import '../styles/global.css'
+import HeaderComponent from '../components/HeaderComponent.astro';
+import FooterComponent from '../components/FooterComponent.astro';
+import Fondo from '../assets/images/liceo.png'
+---
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro Basics</title>
+	</head>
+	<body>
+		<div class="fixed inset-0 bg-cover bg-center bg-no-repeat bg-fixed -z-10">
+		<img src={Fondo.src} alt="fondo"/>
+		</div>
+		<HeaderComponent />
+		<slot />
+		<FooterComponent />
+	</body>
+</html>
+
+
+

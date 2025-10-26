@@ -1,0 +1,60 @@
+@import "@fontsource-variable/open-sans";
+@import "tailwindcss";
+
+@theme {
+  --font-open: "Open Sans Variable", sans-serif;
+
+  --color-cards: #003366; /* Color de fondo de las tarjetas */
+  --color-letras: #ffffff;
+  --color-letras-dos: #000000; 
+  --color-bordes: #fb2c36; /* Color de los bordes */
+  --color-menu: #fb2c36; /* Color de los items del menu */
+  --color-submenus: #003366; /* Color de fondo del menu */
+  --color-cvfondos: #003366; /* Color de fondo de los cv */
+}
+
+@layer components{
+  .cards-big{
+    @apply mx-auto w-[1100px] mt-12 mb-12 p-6 rounded-xl text-letras text-[1.1rem] leading-[2] bg-cards/[0.7];
+  }
+}
+/*Menu*/
+@layer components{
+  .menu-item{
+    @apply text-letras font-medium px-2 py-3 inline-block transition duration-300 group-hover:text-red-500 group-hover:border-b-2 border-bordes;
+  }
+  .sub-menus{
+    @apply absolute top-full left-0 mt-2 bg-submenus/[0.7] text-letras shadow-lg rounded-xl w-[220px] opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 ease-in-out z-50;
+  }
+  .sub-sub-menus{
+    @apply absolute top-0 left-full ml-1 bg-submenus/[0.7] shadow-lg rounded-xl w-[150px] opacity-0 invisible translate-y-2 group-hover/sub:opacity-100 group-hover/sub:visible group-hover/sub:translate-y-0 transition-all duration-300 ease-in-out z-50;
+  }
+}
+
+/* Historia */
+@layer components {
+  .tabla-general {
+    @apply bg-cards/[0.7] text-letras opacity-90;
+  }
+  .tabla-texto {
+    @apply px-6 py-4 font-open border border-bordes ;
+  }
+  .tabla-texto2 {
+    @apply px-6 py-4 border border-bordes;
+  }
+}
+/*Equipo Aytue*/
+@layer components {
+  .card-equipo {
+    @apply flex justify-center mb-10;
+  }
+  .card-equipo-gen {
+    @apply bg-cards/[0.7] shadow-lg rounded-xl p-5 text-center; 
+  }
+  .img-card {
+    @apply w-40 h-52 mx-auto object-cover rounded-md mb-4; 
+  }
+  .text-card {
+    @apply text-letras text-sm; 
+  }
+}

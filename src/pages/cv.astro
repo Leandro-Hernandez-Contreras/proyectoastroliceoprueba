@@ -1,0 +1,24 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Sleep from '../assets/images/sleep.jpg';
+import FormCard from '../components/FormCardComponent.astro';
+import InputField from '../components/CasillasComponent.astro';
+import FileInput from '../components/FileComponent.astro';
+---
+<Layout>
+  <div class="w-[1200px] mx-auto mt-30 mb-10 flex justify-center items-center">
+    <img src={Sleep.src} alt="" class="w-full h-[300px] object-cover rounded-lg">
+    <div class="text-letras font-semibold absolute bg-cvfondos/55 w-[450px] rounded-2xl text-left p-4 text-2xl">
+      <h1>Trabaja con sleep</h1>
+    </div>
+  </div>
+
+  <div class="mx-auto py-10">
+    <FormCard buttonText="Postular ahora">
+      <InputField id="nombre" label="Nombre" />
+      <InputField id="especialidad" label="Especialidad" />
+      <InputField id="correo" label="Correo" type="email" />
+      <FileInput id="archivo" label="Sube tu CV" />
+    </FormCard>
+  </div>
+</Layout>
